@@ -13,3 +13,8 @@ test.py
 test2.py
 *.json
 *.html
+
+# environment variables (API keys, secrets)
+
+.env
+.env.local
